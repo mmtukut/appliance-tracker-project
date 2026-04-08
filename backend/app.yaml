@@ -1,0 +1,10 @@
+runtime: nodejs20
+env_variables:
+  NODE_ENV: production
+  PORT: 8080
+  DB_SOCKET_PATH: "/cloudsql/studio-6084005125-75144:us-central1:appliance-tracker-db"
+  DB_USER: root
+  DB_PASSWORD: "SecurePassword123!"
+  DB_NAME: appliance_tracker
+  JWT_SECRET: "appliance_tracker_jwt_secret_gcp"
+  FRONTEND_URL: "https://studio-6084005125-75144.web.app"
