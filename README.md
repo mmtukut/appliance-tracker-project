@@ -220,10 +220,10 @@ SHOW TABLES;
 | Component | Quantity |  
 |-----------|----------|  
 | ESP32-WROOM-32 | 1 | 
-| ACS712-20A Sensor | 8 | 
+| ACS712-20A Sensor | 6 | 
 | 8-Channel Relay Module | 1 | 
 | 5V Power Supply | 1 | 
-| Jumper Wires | 1 set | 
+| Jumper Wires | 4 set | 
 | Project Enclosure | 1 | 
 
 ### Wiring Diagram
