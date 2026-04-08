@@ -217,15 +217,14 @@ SHOW TABLES;
 
 ### Components Required
 
-| Component | Quantity | Est. Cost (₦) |
-|-----------|----------|---------------|
-| ESP32-WROOM-32 | 1 | 4,500 |
-| ACS712-20A Sensor | 8 | 6,400 (800×8) |
-| 8-Channel Relay Module | 1 | 3,500 |
-| 5V Power Supply | 1 | 2,000 |
-| Jumper Wires | 1 set | 500 |
-| Project Enclosure | 1 | 2,000 |
-| **TOTAL** | | **₦18,900** |
+| Component | Quantity |  
+|-----------|----------|  
+| ESP32-WROOM-32 | 1 | 
+| ACS712-20A Sensor | 8 | 
+| 8-Channel Relay Module | 1 | 
+| 5V Power Supply | 1 | 
+| Jumper Wires | 1 set | 
+| Project Enclosure | 1 | 
 
 ### Wiring Diagram
 
